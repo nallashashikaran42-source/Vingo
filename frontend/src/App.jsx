@@ -16,7 +16,7 @@ import Checkout from './pages/Checkout'
 import MyOrders from './pages/MyOrders'
 import OwnerOrders from './pages/OwnerOrders'
 
-export const serverUrl = import.meta.env.VITE_SERVER_URL
+export const serverUrl = "http://localhost:1845"
 
 const App = () => {
   useGetCurrentUser()
