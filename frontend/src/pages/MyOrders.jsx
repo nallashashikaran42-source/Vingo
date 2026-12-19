@@ -8,7 +8,7 @@ import {
     FaUtensils,
     FaShieldAlt
 } from "react-icons/fa";
-import { serverUrl } from "../App";
+import { serverUrl } from "../config";
 import socket from "../socket";
 import LiveDeliveryTrackingMap from "../components/LiveDeliveryTrackingMap";
 

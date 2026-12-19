@@ -2,7 +2,7 @@ import axios from 'axios';
 import { useState } from 'react';
 import { IoMdArrowRoundBack } from "react-icons/io";
 import { useNavigate } from "react-router-dom";
-import { serverUrl } from "../App.jsx";
+import { serverUrl } from "../config.jsx";
 
 function ForgetPassword() {
     const [step, setStep] = useState(1);

@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 import { useDispatch } from 'react-redux'
 import axios from 'axios'
-import { serverUrl } from '../App.jsx'
+import { serverUrl } from '../config.jsx'
 import { setUserData } from '../redux/userSlice'
 
 function useGetCurrentUser() {

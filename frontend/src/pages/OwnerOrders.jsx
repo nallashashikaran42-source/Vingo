@@ -8,7 +8,7 @@ import {
     FaPhone,
     FaLocationDot,
 } from "react-icons/fa6";
-import { serverUrl } from "../App";
+import { serverUrl } from "../config";
 import socket from "../socket";
 
 function OwnerOrders() {

@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import axios from 'axios'
-import { serverUrl } from '../App'
+import { serverUrl } from '../config'
 import { useDispatch } from 'react-redux'
 import { setMyShopData } from '../redux/ownerSlice'
 function useGetMyShop() {

@@ -5,7 +5,7 @@ import { FaUtensils, FaMapMarkerAlt } from "react-icons/fa";
 import { useNavigate } from 'react-router-dom'
 import { useSelector, useDispatch } from 'react-redux'
 import axios from 'axios'
-import { serverUrl } from '../App'
+import { serverUrl } from '../config'
 import { setMyShopData } from '../redux/ownerSlice'
 
 function CreateEditShop() {

@@ -4,7 +4,7 @@ import { FaUtensils } from "react-icons/fa";
 import { useNavigate, useParams } from 'react-router-dom'
 import { useSelector, useDispatch } from 'react-redux'
 import axios from 'axios'
-import { serverUrl } from '../App'
+import { serverUrl } from '../config'
 import { setMyShopData } from '../redux/ownerSlice'
 
 const categories = [

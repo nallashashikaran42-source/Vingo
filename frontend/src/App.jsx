@@ -16,7 +16,6 @@ import Checkout from './pages/Checkout'
 import MyOrders from './pages/MyOrders'
 import OwnerOrders from './pages/OwnerOrders'
 
-const serverUrl = import.meta.env.VITE_SERVER_URL;
 
 const App = () => {
   useGetCurrentUser()

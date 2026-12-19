@@ -4,7 +4,7 @@ import { useSelector, useDispatch } from "react-redux";
 import { useNavigate } from "react-router-dom";
 import axios from "axios";
 
-import { serverUrl } from "../App";
+import { serverUrl } from "../config";
 import { clearCart } from "../redux/cartSlice";
 import DeliveryLocationMap from "../components/DeliveryLocationMap";
 
