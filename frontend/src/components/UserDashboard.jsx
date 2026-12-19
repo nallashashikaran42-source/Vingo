@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 import axios from "axios";
 import { useSelector, useDispatch } from "react-redux";
 import { addToCart } from "../redux/cartSlice";
-import { serverUrl } from "../App";
+import { serverUrl } from "../config";
 import {
   FaSearch,
   FaPlus,

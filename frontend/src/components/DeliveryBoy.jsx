@@ -1,7 +1,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import axios from "axios";
-import { serverUrl } from "../App";
+import { serverUrl } from "../config";
 import socket from "../socket";
 
 function DeliveryBoy() {

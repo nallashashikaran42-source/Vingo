@@ -4,7 +4,7 @@ import axios from 'axios'
 import { useNavigate } from 'react-router-dom'
 import { useDispatch } from 'react-redux'
 import { FaPen, FaTrash, FaUtensils } from "react-icons/fa"
-import { serverUrl } from '../App'
+import { serverUrl } from '../config'
 import { setMyShopData } from '../redux/ownerSlice'
 
 function OwnerItemCard({ data }) {
