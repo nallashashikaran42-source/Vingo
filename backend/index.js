@@ -54,7 +54,7 @@ io.on("connection", async (socket) => {
 });
 // MIDDLEWARE
 app.use(cors({
-    origin: "http://localhost:5173",
+    origin: ["http://localhost:5173", "https://vingo-five.vercel.app"],
     credentials: true
 }));
 

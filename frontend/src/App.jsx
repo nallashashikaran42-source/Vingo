@@ -15,8 +15,6 @@ import Cart from './pages/Cart'
 import Checkout from './pages/Checkout'
 import MyOrders from './pages/MyOrders'
 import OwnerOrders from './pages/OwnerOrders'
-import dotenv from "dotenv"
-dotenv.config();
 
 const serverUrl = import.meta.env.VITE_SERVER_URL;
 
